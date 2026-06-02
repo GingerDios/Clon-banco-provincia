@@ -1,0 +1,352 @@
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 4vh;
+}
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5vh;
+}
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3vh;
+}
+h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2.5vh;
+    font-weight: normal;
+}
+a{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2vh;
+    color: black;
+    text-decoration: none;
+}
+body{
+    margin: 0%;
+    background-color:#ebebeb;
+}
+/* navbar*/
+.navbar{
+    width: 100vw;
+    height: 8%;
+    display: flex;
+
+    
+}
+.navlogo{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    height: 10vw;
+    width: 30%;
+    background-color: #ebebeb;
+}
+.navmedio{
+    height: 10vw;
+    width: 20vw;
+    background-color: #ebebeb;
+}
+.navopciones{
+    height: 10vw;
+    width: 60%;
+    background-color: #ebebeb;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.navopcion{
+    display: flex;
+    height: 10vw;
+    width: 10%;
+    background-color: #ebebeb;
+    align-items: center;
+    justify-content: center;
+    
+}
+.navopcion2{
+    display: flex;
+    height: 2.5vw;
+    width: 15%;
+    border: 0.3vh solid black;
+    border-bottom-left-radius: 1vh;
+    border-top-right-radius: 1vh;
+    background-color: #ebebeb;
+    align-items: center;
+    justify-content: center;
+    
+}
+.navmenu{
+    height: 10vw;
+    width: 20vw;
+    background-color: #ebebeb;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+/*carrusel*/
+
+.carrusel-contenedor-principal {
+    position: relative;
+    width: 84vw;             
+    margin: 4vh auto;        
+}
+
+.carrusel {
+    width: 100%;
+    height: 60vh;            
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;     
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.carrusel .tira {
+    width: 500%;             
+    height: calc(100% - 6vh);
+    display: flex;
+    flex-flow: row nowrap;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.carrusel .img {
+    width: 20%;
+    height: 100%;
+    object-fit: cover;       
+}
+
+
+.barra-cotizacion {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 6vh;
+    background-color: #333333; 
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    font-family: Arial, sans-serif;
+    font-size: 1.8vh;
+    z-index: 5;
+}
+
+.barra-cotizacion .titulo-cotizacion {
+    color: #aaaaaa;
+}
+
+.barra-cotizacion .hora-cotizacion {
+    color: #aaaaaa;
+    margin-left: 20px;
+}
+
+
+.carrusel .puntos {
+    position: absolute;
+    bottom: 8vh;             
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.carrusel .punto {
+    height: 10px;
+    width: 10px;
+    background-color: #777777; 
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+.carrusel .punto.activo {
+    background-color: #25b4bb; 
+}
+
+
+
+/*cartas*/
+.contenedorcartas{
+    height: 80vh;
+    width: 84%;
+    display: flex;
+    justify-content: space-between;
+    justify-self: center;
+    align-items: center;
+}
+.carta{
+    height: 70vh;
+    width: 20vw;
+    background-color: #ffffff;
+    border-top-right-radius: 5vh;
+    border-bottom-left-radius: 5vh;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 0px 0px;
+    transition: 0.5s;
+}
+.carta:hover{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: 0.5s;
+}
+.imgcarta{
+    height: 40vh;
+    width: 20vw;
+}
+.txtcarta{
+    height: 30vh;
+    width: 20vw;
+    padding-left: 2vh;
+}
+/*caracteristicas*/
+.contenedorcaract{
+    height: 70vh;
+    width: auto;
+    background:linear-gradient(to right, #25b4bb, #279d2f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contenedorcaract2{
+    height: 60vh;
+    width: 81vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.caractvert{
+    height: 60vh;
+    width: 40vw;
+    background-color: #ffffff;
+    border-top-right-radius: 5vh;
+    border-bottom-left-radius: 5vh;
+    transition: 0.5s;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 1px 1px;
+}
+.caractvert:hover{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: 0.5s;
+}
+.caracthorcaja{
+    height: 60vh;
+    width: 40vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.caracthor{
+    height: 29vh;
+    width: 40vw;
+    background-color: #ffffff;
+    border-top-right-radius: 5vh;
+    border-bottom-left-radius: 5vh;
+    display: flex;
+    transition: 0.5s;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 1px 1px;
+    
+}
+.caracthor:hover{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: 0.5s;
+}
+.imgcarta1{
+    height: 40vh;
+    width: 40vw;
+}
+.txtcarta1{
+    height: 20vh;
+    width: 40vw;
+    padding-left: 2vh;
+}
+.imgcarta2{
+    height:29vh;
+    width: 20vw;
+}
+.txtcarta2{
+    height: 29vh;
+    width: 20vw;
+    padding-left: 2vh;
+    display: flex;
+    align-items: center;
+}
+
+/*footer*/
+
+.footer {
+    background-color: #333333;
+    padding: 4vh 8vw;
+    font-family: Arial, sans-serif;
+}
+
+
+.footer .columnas {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;        
+}
+
+
+.footer .col {
+    width: 20%; 
+}
+
+.footer .col h3 {
+    color: #ffffff;
+    font-size: 2.2vh;
+    margin-bottom: 2vh;
+}
+
+
+.footer .col a {
+    display: block;
+    color: #cccccc;
+    font-size: 1.8vh;
+    text-decoration: none;
+    margin-bottom: 1vh;
+}
+
+.footer .col a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+.footer .col p {
+    color: #ffffff;
+    font-size: 1.8vh;
+    margin-top: 3vh;
+    margin-bottom: 1vh;
+}
+
+
+.footer .redes {
+    display: flex;
+    gap: 10px; 
+}
+
+.footer .redes a {
+    display: inline; 
+    color: #25b4bb;
+    font-weight: bold;
+}
+
+
+.footer hr {
+    border: 0;
+    height: 1px;
+    background-color: #555555;
+    margin: 4vh 0 2vh 0;
+}
+
+.footer .abajo {
+    text-align: center;
+}
+
+.footer .abajo p {
+    color: #aaaaaa;
+    font-size: 1.6vh;
+}
